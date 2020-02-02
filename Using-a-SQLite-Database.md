@@ -53,8 +53,8 @@ Any application that wishes to use the database should have an appsettings.json 
 
 ## Writing to the Database
 
-Please see the information in the [Using the Database API](https://github.com/davewalker5/DroneFlightLogDb/wiki/Using-the-Database-API) page.
+Please see the information in the [Using the Database Business Logic](https://github.com/davewalker5/DroneFlightLogDb/wiki/Using-the-Business-Logic) page.
 
 ## Querying the Data
 
-Please see the information in the [Using the Database API](https://github.com/davewalker5/DroneFlightLogDb/wiki/Using-the-Database-API) page.
+Please see the information in the [Using the Database Business Logic](https://github.com/davewalker5/DroneFlightLogDb/wiki/Using-the-Business-Logic) page.
