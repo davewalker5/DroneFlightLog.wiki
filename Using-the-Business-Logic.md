@@ -8,7 +8,15 @@ The factory class exposes the following properties:
 
 | Property | Type | Comments |
 | --- | --- | --- |
-| To | Be | Completed |
+| Context | IDroneFlightLogDbContext | Database context passed to the factory  on instantiation |
+| Addresses | IAddressManager | Exposes methods for reading and creating operator addresses |
+| Drones | IDroneManager | Exposes methods for reading and creating drones |
+| Flights | IFlightManager | Exposes methods for reading and creating flights |
+| Locations | ILocationManager | Exposes methods for reading and creating flight locations |
+| Manufacturers | IManufacturerManager | Exposes methods for reading and creating manufacturers |
+| Models | IModelManager | Exposes methods for reading and creating drone models |
+| Operators | IOperatorManager | Exposes methods for reading and creating operators |
+| Properties | IFlightPropertyManager | Exposes methods for reading and creating named flight properties and property values |
 
 ## Creating a Drone Flight Log Business Logic Factory
 
