@@ -1,5 +1,18 @@
-The flight log database implementation makes use of Entity Framework Core.
+## About the Drone Flight Log Database
 
-The DroneFlightLog.Data namespace includes the entities, interface definitions and business logic for reading and writing drone flight data. The business logic includes a "factory" class that is the sole entry point  for applications wishing to use the business logic, exposing and co-ordinating the other business logic classes that are only visible internally.
+DroneFlightLogDb implements the entities and business logic for an SQL-based drone flight logbook, providing facilities for recording and querying the following data:
 
-Separate DroneFlightLog.Data._DBMS_ namespaces contain implementations of the database context and associated context factory for each supported DBMS.
+* Operator details
+* Drones, models and manufacturers
+* Flights, flight locations and flight properties
+
+It supports the following database types:
+
+| Type | Purpose |
+| --- | --- |
+| In Memory | In-memory database for transient storage and targetted at unit testing |
+| SQLite | Permanent storage in a SQLite database |
+
+## Trello
+
+*  [Drone Flight Log on Trello](https://trello.com/b/AUdXWEIg)
