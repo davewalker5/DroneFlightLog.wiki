@@ -73,4 +73,21 @@ It is therefore the consumers responsibility to save changes at appropriate poin
 
 ## Exceptions
 
-TO BE COMPLETED
+The following custom exceptions may be thrown if an error condition is  encountered while using the business logic:
+
+| Type | Meaning  |
+| --- | --- |
+| AddressExistsException | An attempt has been made to create an address where the house number, postcode and country already exists |
+| AddressNotFoundException | An attempt has been made to use the Id for an address that does not exist |
+| DroneExistsException | An attempt has been made to create a drone where a drone with the serial number and model already exists |
+| DroneNotFoundException | An attempt has been made to use the Id for a drone that does not exist |
+| LocationExistsException | An attempt has been made to create a location where a location with the specified name already exists |
+| LocationNotFoundException | An attempt has been made to use the Id for a location that does not exist |
+| ManufacturerExistsException | An attempt has been made to create a manufacturer where a manufacturer with the specified name already exists |
+| ManufacturerNotFoundException | An attempt has been made to use the Id for a manufacturer that does not exist |
+| ModelExistsException | An attempt has been made to create a model where a model with the name and manufacturer already exists |
+| ModelNotFoundException | An attempt has been made to use the Id for a model that does not exist |
+| OperatorExistsException | An attempt has been made to create an operator where an operator with the specified first names and surname already exists at the specified address |
+| OperatorNotFoundException | An attempt has been made to use the Id for an operator that does not exist |
+| PropertyExistsException | An attempt has been made to create a named property where a property with the specified name already exists |
+| ValueExistsException | An attempt has been made to create a second value for a single-instance named property where  a value already exists on the flight |
