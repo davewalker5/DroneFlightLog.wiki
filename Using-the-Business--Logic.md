@@ -20,6 +20,10 @@ The factory class exposes the following properties:
 The following are the using statements for a SQLite database:
 
 ```csharp
+using DroneFlightLog.Data.Entities;
+using DroneFlightLog.Data.Exceptions;
+using DroneFlightLog.Data.Factory;
+using DroneFlightLog.Data.Interfaces;
 using DroneFlightLog.Data.Sqlite;
 ```
 
@@ -57,7 +61,7 @@ factory.Context.SaveChanges();
 
 __Note that none of the factory methods call the SaveChanges() method on the context, to commit changes to the database__.
 
-It is therefore the consumers responsibility to save changes at appropriate points. This gives the calling application control over the batching of database operations into transactions.
+It is therefore the consumers responsibility to save changes at appropriate points, as per the example given above. This gives the calling application control over the batching of database operations into transactions.
 
 ## Exceptions
 
