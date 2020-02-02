@@ -1,4 +1,12 @@
-## Business Logic Overview
+## Implementation Overview
+
+The flight log database is implemented in C# and uses Entity Framework Core.
+
+The DroneFlightLog.Data namespace includes the entities, interface definitions and business logic for reading and writing drone flight data. The business logic includes a "factory" class that is the sole entry point  for applications wishing to use the business logic, exposing and co-ordinating the other business logic classes that are only visible internally.
+
+Separate DroneFlightLog.Data._DBMS_ namespaces contain implementations of the database context and associated context factory for each supported DBMS.
+
+## Business Logic
 
 Internally, the logic for accessing the drone flight log data is implemented in a number of classes in the DroneFlightLog.Data.Logic namespace.
 
