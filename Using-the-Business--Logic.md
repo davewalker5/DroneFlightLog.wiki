@@ -12,8 +12,6 @@ The factory class exposes the following properties:
 
 ## Creating a Drone Flight Log Business Logic Factory
 
-The steps involved in 
-
 * Reference the DroneFlightLog.Data library
 * Reference the DroneFlightLog.Data._DBMS_ library appropriate for your DBMS
 * Create a database context
