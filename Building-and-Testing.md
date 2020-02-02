@@ -1,6 +1,6 @@
 ## Prerequisites
 
-You will need .NET Core 3.0 and .NET Core 3.1.101 installed to build the Drone Flight Log Database. Instructions for downloading and installing are on the .NET website:
+You will need .NET Core 3.1.101 installed to build the Drone Flight Log Database. Instructions for downloading and installing are on the .NET website:
 
 [https://dotnet.microsoft.com/download](https://dotnet.microsoft.com/download)
 
