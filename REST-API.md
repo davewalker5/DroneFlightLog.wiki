@@ -119,3 +119,9 @@ Set the Content-Type header to "application/json" and the body for the request t
 Send the request. The response should be "200 OK" with the response body containing the JWT authentication token.
 
 With Postman, the token can be sent with subsequent requests using the  "Authorisation" tab, setting the type to "Bearer Token" and the "Token" to the JWT token returned by the service.
+
+## Docker
+
+The Drone Flight Log API is also available as a Docker container image. Please see the following Docker Hub repository for more information:
+
+- [droneflightlogapisqlite](https://hub.docker.com/r/davewalker5/droneflightlogapisqlite)
