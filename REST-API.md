@@ -16,9 +16,11 @@ Step 1 is described in separate pages on this Wiki. Steps 2-5 are described belo
 
 ## Add a User to the Database
 
-The [DroneFlightLog.Api](https://github.com/davewalker5/DroneFlightLog.Api) repository includes a user management tool. To use the tool:
+To use the REST service, it's necessary to authenticate with it so there is a requirement for there to be at least one registered user in database.
 
-Edit the "appsettings.json" file in the "DroneFLightLog.Users" folder and set the location of the database to that used in step 1, above:
+The [DroneFlightLog.Api](https://github.com/davewalker5/DroneFlightLog.Api) repository includes a user management tool that allows you to add users, change their passwords and remove users from the command line.
+
+To use the tool, first edit the "appsettings.json" file in the "DroneFLightLog.Users" folder and set the location of the database to that used in step 1, above:
 
 ```json
 {
