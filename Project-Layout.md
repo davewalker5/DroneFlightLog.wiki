@@ -8,7 +8,7 @@ The core database is distributed as a set of repos and associated NuGet packages
 | [DroneFlightLogDb](https://github.com/davewalker5/DroneFlightLogDb/) | [DroneFlightLog.Data.InMemory](https://www.nuget.org/packages/DroneFlightLog.Data.InMemory/) | EF database context for an in-memory database |
 | [DroneFlightLogDb](https://github.com/davewalker5/DroneFlightLogDb/) | [DroneFlightLog.Data.Sqlite](https://www.nuget.org/packages/DroneFlightLog.Data.Sqlite/) | EF database context for a SQLite database |
 
-It has the following associated repos: 
+It has the following ancillary repos: 
 
 | Repo | Purpose |
 | --- | --- |
