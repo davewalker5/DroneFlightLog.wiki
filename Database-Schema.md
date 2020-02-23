@@ -11,6 +11,7 @@ Conceptually, the schema is broken down into the following sections:
 | Operator Information | Details of oeprators and their addresses |
 | Flight Properties | The set of named properties that can be recorded about logged flights |
 | Flight Information | The containing "Flight" and its associated property values |
+| Security Implementation | Registered users for use in authentication via the [associated REST API](https://github.com/davewalker5/DroneFlightLogDb/wiki/REST-API) |
 
 ## Drone Information
 
@@ -69,3 +70,7 @@ Each flight is associated with a drone, a location and an operator and has one o
 | FlightPropertyValues | Property values for the flight |
 
 The  "Start" and "End" columns on the flight record hold the date and time the flight started and completed, respectively.
+
+## Security Implementation
+
+The registered users for the application are held in the FlightLogUsers table. The contents of the table are used to authenticate users via the [associated REST API](https://github.com/davewalker5/DroneFlightLogDb/wiki/REST-API).
