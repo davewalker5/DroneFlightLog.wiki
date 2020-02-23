@@ -25,6 +25,7 @@ The factory class exposes the following properties:
 | Models | IModelManager | Exposes methods for reading and creating drone models |
 | Operators | IOperatorManager | Exposes methods for reading and creating operators |
 | Properties | IFlightPropertyManager | Exposes methods for reading and creating named flight properties and property values |
+| Users | IUserManager | Exposes methods for authenticating and managing registered users of the application |
 
 ## Creating a Drone Flight Log Business Logic Factory
 
@@ -98,4 +99,6 @@ The following custom exceptions may be thrown if an error condition is  encounte
 | OperatorExistsException | An attempt has been made to create an operator where an operator with the specified first names and surname already exists at the specified address |
 | OperatorNotFoundException | An attempt has been made to use the Id for an operator that does not exist |
 | PropertyExistsException | An attempt has been made to create a named property where a property with the specified name already exists |
+| UserExistsException | An attempt has been made to create a user where a user with the specified name already exists |
+| UserNotFoundException | An attempt has been made to use a user name or Id for a user that does not exist |
 | ValueExistsException | An attempt has been made to create a second value for a single-instance named property where  a value already exists on the flight |
