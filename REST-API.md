@@ -14,7 +14,7 @@ Complete the following steps, in order, to run the DroneFlightLog REST API:
 
 Step 1 is described in separate pages on this Wiki. Steps 2-5 are described below.
 
-## Adding a User to the Database
+## Add a User to the Database
 
 The [DroneFlightLog.Api](https://github.com/davewalker5/DroneFlightLog.Api) repository includes a user management tool. To use the tool:
 
@@ -54,7 +54,7 @@ Drone Flight Log User Management 1.0.0.0
 Added user <username>
 ```
 
-## Confiugre, Build and Run the Service
+## Configure, Build and Run the Service
 
 Edit the "appsettings.json" file in the "DroneFLightLog.Api" folder and set the location of the database in the "ConnectionStrings" section to that used in step 1, above:
 
