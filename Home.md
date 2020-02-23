@@ -5,6 +5,7 @@ DroneFlightLogDb implements the entities and business logic for an SQL-based dro
 * Operator details
 * Drones, models and manufacturers
 * Flights, flight locations and flight properties
+* A REST API for accessing and making changes to the data
 
 It supports the following database types:
 
