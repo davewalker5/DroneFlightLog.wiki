@@ -7,13 +7,12 @@ The REST API is implemented in C# using ASP.NET Web API. The source code is publ
 Complete the following steps, in order, to run the DroneFlightLog REST API:
 
 1. [Create a SQLite database](https://github.com/davewalker5/DroneFlightLogDb/wiki/Using-a-SQLite-Database)
-2. [Build the service and the user management utility](https://github.com/davewalker5/DroneFlightLogDb/wiki/Building-and-Testing)
-3. Add a user to the database
-4. Configure, build and run the service
-5. View the API documentation
-6. Authenticate with the service
+2. Add a user to the database
+3. Configure, build and run the service
+4. View the API documentation
+5. Authenticate with the service
 
-Steps 1 & 2 are described in separate pages on this Wiki. Steps 3-6 are described below.
+Step 1 is described in separate pages on this Wiki. Steps 2-5 are described below.
 
 ## Adding a User to the Database
 
@@ -84,7 +83,7 @@ info: Microsoft.Hosting.Lifetime[0]
 info: Microsoft.Hosting.Lifetime[0]
       Hosting environment: Development
 info: Microsoft.Hosting.Lifetime[0]
-      Content root path: /src/DroneFlightLog.Api
+      Content root path: /Users/dave/Dropbox/Development/GitHub/DroneFlightLog.Api/src/DroneFlightLog.Api
 ```
 
 ## Viewing the API Documentation
