@@ -62,7 +62,7 @@ Edit the "appsettings.json" file in the "DroneFLightLog.Api" folder and set the 
 
 ```json
 "ConnectionStrings": {
-  "DroneLogDb": "Data Source=<path>/droneflightlog.db"
+  "DroneFlightLogDb": "Data Source=<path>/droneflightlog.db"
 }
 ```
 
