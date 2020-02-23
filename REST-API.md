@@ -86,7 +86,7 @@ info: Microsoft.Hosting.Lifetime[0]
       Content root path: /Users/dave/Dropbox/Development/GitHub/DroneFlightLog.Api/src/DroneFlightLog.Api
 ```
 
-## Viewing the API Documentation
+## View the API Documentation
 
 The API integrates [Swagger](https://swagger.io) using [Swashbuckle](https://github.com/domaindrivendev/Swashbuckle.AspNetCore). With the service running, browse to the following URL on your local machine:
 
