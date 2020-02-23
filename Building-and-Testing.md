@@ -6,18 +6,30 @@ You will need .NET Core 3.1.101 installed to build the Drone Flight Log Database
 
 This documentation demonstrates use of the .NET command line, rather than an IDE, for building, testing and running the API and test applications.
 
-## Building the Projects
+## Building the Database Logic
 
-To build the database code, open a terminal window, change to the "src" folder of your working copy and run the following:
+- Clone or download a copy of the [DroneFlightLogDb](https://github.com/davewalker5/DroneFlightLogDb) repository
+- Open a terminal window, change to the "src" folder of your working copy
+- Run the following:
 
 ```
 dotnet build DroneFlightLogDb.sln
 ```
 
-## Running the Unit Tests
+## Running the Database Logic Unit Tests
 
-To run the unit tests, open a terminal window, change to the "src" folder of your working copy and run the following:
+To run the unit tests, open a terminal window, change to the "src" folder of your working copy of the [DroneFlightLogDb](https://github.com/davewalker5/DroneFlightLogDb) repository and run the following:
 
 ```
 dotnet test DroneFlightLogDb.sln
+```
+
+## Building the REST API
+
+- Clone or download a copy of the [DroneFlightLog.Api](https://github.com/davewalker5/DroneFlightLog.Api) repository
+- Open a terminal window, change to the "src" folder of your working copy
+- Run the following:
+
+```
+dotnet build DroneFlightLog.Api.sln
 ```
