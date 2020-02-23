@@ -1,1 +1,120 @@
-TO BE COMPLETED
+## About the REST API
+
+The REST API is implemented in C# using ASP.NET Web API. The source code is published in a separate GitHub repository, [here](https://github.com/davewalker5/DroneFlightLog.Api).
+
+## Getting Started With the API
+
+Complete the following steps, in order, to run the DroneFlightLog REST API:
+
+1. [Create a SQLite database](https://github.com/davewalker5/DroneFlightLogDb/wiki/Using-a-SQLite-Database)
+2. [Build the service and the user management utility](https://github.com/davewalker5/DroneFlightLogDb/wiki/Building-and-Testing)
+3. Add a user to the database
+4. Configure, build and run the service
+5. View the API documentation
+6. Authenticate with the service
+
+Steps 1 & 2 are described in separate pages on this Wiki. Steps 3-6 are described below.
+
+## Adding a User to the Database
+
+The [DroneFlightLog.Api](https://github.com/davewalker5/DroneFlightLog.Api) repository includes a user management tool. To use the tool:
+
+Edit the "appsettings.json" file in the "DroneFLightLog.Users" folder and set the location of the database to that used in step 1, above:
+
+```json
+{
+  "ConnectionStrings": {
+    "DroneLogDb": "Data Source=<path>/droneflightlog.db"
+  }
+}
+```
+
+Open a terminal window, change to your working copy of the DroneFlightLog.Users project and enter the following commands to build the project and show its "usage" message:
+
+```
+dotnet build
+dotnet run
+```
+
+The output from the "run" command should look similar to the following:
+
+```
+Usage : DroneFlightLog.Users add|setpassword|delete username [password]
+```
+
+Add a user to the database by running the following command, replacing the <username> and <password> as appropriate:
+
+```
+dotnet run -- add <username> <password>
+```
+
+The output should be similar to the following:
+
+```
+Drone Flight Log User Management 1.0.0.0
+Added user <username>
+```
+
+## Confiugre, Build and Run the Service
+
+Edit the "appsettings.json" file in the "DroneFLightLog.Api" folder and set the location of the database in the "ConnectionStrings" section to that used in step 1, above:
+
+```json
+"ConnectionStrings": {
+  "DroneLogDb": "Data Source=<path>/droneflightlog.db"
+}
+```
+
+Open a terminal window, change to your working copy of the DroneFlightLog.Users project and enter the following commands to build and run the service:
+
+```
+dotnet build
+dotnet run
+```
+
+The output from the "run" command should be similar to the following:
+
+```
+info: Microsoft.Hosting.Lifetime[0]
+      Now listening on: https://localhost:5001
+info: Microsoft.Hosting.Lifetime[0]
+      Now listening on: http://localhost:5000
+info: Microsoft.Hosting.Lifetime[0]
+      Application started. Press Ctrl+C to shut down.
+info: Microsoft.Hosting.Lifetime[0]
+      Hosting environment: Development
+info: Microsoft.Hosting.Lifetime[0]
+      Content root path: /Users/dave/Dropbox/Development/GitHub/DroneFlightLog.Api/src/DroneFlightLog.Api
+```
+
+## Viewing the API Documentation
+
+The API integrates [Swagger](https://swagger.io) using [Swashbuckle](https://github.com/domaindrivendev/Swashbuckle.AspNetCore). With the service running, browse to the following URL on your local machine:
+
+https://localhost:5001
+
+The API documentation should be displayed.
+
+## Authenticate with the Service
+
+I use [Postman](https://www.postman.com) to send requests to the service and view the responses during development but any REST development tool can be used.
+
+Set up a request with the following properties:
+
+| Property | Value |
+| --- | --- |
+| Verb | POST |
+| URL | https://localhost:5001/users/authenticate |
+
+Set the Content-Type header to "application/json" and the body for the request to the following, substituting the username and password created above:
+
+```
+{
+    "username": "<username>",
+    "password": "<password>"
+}
+```
+
+Send the request. The response should be "200 OK" with the response body containing the JWT authentication token.
+
+With Postman, the token can be sent with subsequent requests using the  "Authorisation" tab, setting the type to "Bearer Token" and the "Token" to the JWT token returned by the service.
