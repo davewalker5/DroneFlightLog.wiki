@@ -1,13 +1,18 @@
 ## Components of the Drone Flight Log Database
 
-The database is distributed as a set of repos and associated NuGet packages, as follows:
+The core database is distributed as a set of repos and associated NuGet packages, as follows:
 
 | Repo | NuGet Package | Purpose |
 | --- | --- | --- |
 | [DroneFlightLogDb](https://github.com/davewalker5/DroneFlightLogDb/) | [DroneFlightLog.Data](https://www.nuget.org/packages/DroneFlightLog.Data/) | Entities and business logic |
 | [DroneFlightLogDb](https://github.com/davewalker5/DroneFlightLogDb/) | [DroneFlightLog.Data.InMemory](https://www.nuget.org/packages/DroneFlightLog.Data.InMemory/) | EF database context for an in-memory database |
 | [DroneFlightLogDb](https://github.com/davewalker5/DroneFlightLogDb/) | [DroneFlightLog.Data.Sqlite](https://www.nuget.org/packages/DroneFlightLog.Data.Sqlite/) | EF database context for a SQLite database |
-| [DroneFlightLog.Api](https://github.com/davewalker5/DroneFlightLog.Api/) | - | ASP.NET Core Web API service for accessing a drone flight log database |
+
+It has the following associated repos: 
+
+| Repo | Purpose |
+| --- | --- |
+| [DroneFlightLog.Api](https://github.com/davewalker5/DroneFlightLog.Api/) | ASP.NET Core Web API service for accessing a drone flight log database |
 
 ## DroneFlightLogDb Project Structure
 
