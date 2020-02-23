@@ -84,7 +84,7 @@ info: Microsoft.Hosting.Lifetime[0]
 info: Microsoft.Hosting.Lifetime[0]
       Hosting environment: Development
 info: Microsoft.Hosting.Lifetime[0]
-      Content root path: /Users/dave/Dropbox/Development/GitHub/DroneFlightLog.Api/src/DroneFlightLog.Api
+      Content root path: /src/DroneFlightLog.Api
 ```
 
 ## Viewing the API Documentation
