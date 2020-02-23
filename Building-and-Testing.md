@@ -27,9 +27,4 @@ dotnet test DroneFlightLogDb.sln
 ## Building the REST API
 
 - Clone or download a copy of the [DroneFlightLog.Api](https://github.com/davewalker5/DroneFlightLog.Api) repository
-- Open a terminal window, change to the "src" folder of your working copy
-- Run the following:
-
-```
-dotnet build DroneFlightLog.Api.sln
-```
+- Refer to the [REST API](https://github.com/davewalker5/DroneFlightLogDb/wiki/REST-API) page for instructions on configuring and building the  service
