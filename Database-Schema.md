@@ -8,7 +8,7 @@ Conceptually, the schema is broken down into the following sections:
 | --- | --- |
 | Drone Information | The drones and associated models and manufacturers held in the log |
 | Location Information | The named locations for logged flights |
-| Operator Information | Details of oeprators and their addresses |
+| Operator Information | Details of operators and their addresses |
 | Flight Properties | The set of named properties that can be recorded about logged flights |
 | Flight Information | The containing "Flight" and its associated property values |
 | Security Implementation | Registered users for use in authentication via the [associated REST API](https://github.com/davewalker5/DroneFlightLogDb/wiki/REST-API) |
