@@ -32,3 +32,15 @@ It has the following ancillary repos:
 | --- | --- | --- | --- |
 | DroneFlightLog.Api | ASP.NET Core Web API | .NET Core 3.1 | Service implementation |
 | DroneFlightLog.Users | Console | .NET Core 3.1 | Command line user management utility |
+
+## DroneFlightLog.Mvc Project Structure
+
+| Project Name | Type | Targets | Comments |
+| --- | --- | --- | --- |
+| DroneFlightLog.Mvc | ASP.NET Core MVC | .NET Core 3.1 | UI implementation |
+
+## DroneFlightLog.Importer Project Structure
+
+| Project Name | Type | Targets | Comments |
+| --- | --- | --- | --- |
+| DroneFlightLog.Importer | Console Application | .NET Core 3.1 | CSV importer implementation |
