@@ -13,6 +13,8 @@ It has the following ancillary repos:
 | Repo | Purpose |
 | --- | --- |
 | [DroneFlightLog.Api](https://github.com/davewalker5/DroneFlightLog.Api/) | ASP.NET Core Web API service for accessing a drone flight log database |
+| [DroneFlightLog.Mvc](https://github.com/davewalker5/DroneFlightLog.Mvc/) | ASP.NET Core MVC user interface for accessing a drone flight log database via the REST service |
+| [DroneFlightLog.Importer](https://github.com/davewalker5/DroneFlightLog.Importer/) | .NET Core console application for importing CSV data into a drone flight log database |
 
 ## DroneFlightLogDb Project Structure
 
