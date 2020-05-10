@@ -66,7 +66,7 @@ Edit the "appsettings.json" file in the "DroneFLightLog.Api" folder and set the 
 }
 ```
 
-Open a terminal window, change to your working copy of the DroneFlightLog.Users project and enter the following commands to build and run the service:
+Open a terminal window, change to your working copy of the DroneFlightLog.Api project and enter the following commands to build and run the service:
 
 ```
 dotnet build
