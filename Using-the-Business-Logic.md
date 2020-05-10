@@ -70,7 +70,7 @@ foreach (var manufacturer in manufacturers)
 Again, by  way of example, the following adds a new manufacturer to the database:
 
 ```csharp
-Manufacturer manufacturer = factory.Manufacturers.AddManufacturer("Airbus");
+Manufacturer manufacturer = factory.Manufacturers.AddManufacturer("DJI");
 factory.Context.SaveChanges();
 ```
 
