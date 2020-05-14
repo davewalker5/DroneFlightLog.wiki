@@ -22,7 +22,7 @@ It has the following ancillary repos:
 | --- | --- | --- | --- |
 | DroneFlightLog.Data | Class library | .NET Standard 2.1 | Entities and business logic |
 | DroneFlightLog.Data.InMemory | Class library | .NET Standard 2.1 | In-Memory context and associated factory |
-| DroneFlightLog.Data.Migrations | Class library | .NET Core 3.1 | Example application for creating the database using EF migrations |
+| DroneFlightLog.Data.Manager | Console Application | .NET Core 3.1 | Database and user management console application |
 | DroneFlightLog.Data.Sqlite | Class library | .NET Standard 2.1 | SQLite context and associated factory |
 | DroneFlightLog.Data.Tests | MS Test | .NET Core 3.1 | Unit Tests |
 
@@ -31,7 +31,6 @@ It has the following ancillary repos:
 | Project Name | Type | Targets | Comments |
 | --- | --- | --- | --- |
 | DroneFlightLog.Api | ASP.NET Core Web API | .NET Core 3.1 | Service implementation |
-| DroneFlightLog.Users | Console | .NET Core 3.1 | Command line user management utility |
 
 ## DroneFlightLog.Mvc Project Structure
 
