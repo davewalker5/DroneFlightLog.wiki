@@ -15,10 +15,9 @@ Prior to capturing data to a SQLite database, you must ensure:
 * The database file has been created
 * The Entity Framework Core migrations have been run to set up the database tables required by the capture
 
-The easiest way to do this is to use a console application to run the migrations:
+The [DroneFlightLogDb](https://github.com/davewalker5/DroneFlightLogDb) repository includes a database management tool that includes an option that completes the above actions for you.
 
-- Create a console application that references the DroneFlightLog.Data library
-- Add an appsettings.json file with the following content:
+To use the tool, first edit the "appsettings.json" file in the "DroneFlightLog.Manager" folder and set the location where you want the database to be created:
 
 ```json
 {
@@ -28,24 +27,36 @@ The easiest way to do this is to use a console application to run the migrations
 }
 ```
 
-- Where _path_ is the path to the folder where you wish the database to be written
-- Set the build action on the "appsettings.json" file to Content
-- Set the "copy to output" property on the "appsettings.json" file to "Always"
-- Add the following using statements to the Program.cs file of the application:
+Open a terminal window, change to your working copy of the DroneFlightLog.Manager project and enter the following commands to build the project and show its "usage" message:
 
-```csharp
-using DroneFlightLog.Data.Sqlite;
-using Microsoft.EntityFrameworkCore;
+```
+dotnet build
+dotnet run
 ```
 
-- Add the following to the Main() method:
+The output from the "run" command should look similar to the following:
 
-```csharp
-DroneFlightLogDbContext context = new DroneFlightLogDbContextFactory().CreateDbContext(null);
-context.Database.Migrate();
+```
+Drone Flight Log Database Management 1.0.0.0
+Usage:
+[1] DroneFlightLog.Manager add username password
+[2] DroneFlightLog.Manager setpassword username password
+[3] DroneFlightLog.Manager delete username
+[4] DroneFlightLog.Manager update
 ```
 
-- Compile and run the application to create the SQLite database at the specified _path_
+Create the database in the location specified in the appsettings.json file by running the following command:
+
+```
+dotnet run -- update
+```
+
+The output should be similar to the following:
+
+```
+Drone Flight Log Database Management 1.0.0.0
+Applied the latest database migrations
+```
 
 ### Configuring Your Application Settings File
 
