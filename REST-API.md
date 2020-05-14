@@ -30,7 +30,7 @@ To use the tool, first edit the "appsettings.json" file in the "DroneFLightLog.M
 }
 ```
 
-Open a terminal window, change to your working copy of the DroneFlightLog.Users project and enter the following commands to build the project and show its "usage" message:
+Open a terminal window, change to your working copy of the DroneFlightLog.Manager project and enter the following commands to build the project and show its "usage" message:
 
 ```
 dotnet build
@@ -63,7 +63,7 @@ Added user <username>
 
 ## Configure, Build and Run the Service
 
-Edit the "appsettings.json" file in the "DroneFLightLog.Api" folder and set the location of the database in the "ConnectionStrings" section to that used in step 1, above:
+Edit the "appsettings.json" file in the "DroneFlightLog.Api" folder and set the location of the database in the "ConnectionStrings" section to that used in step 1, above:
 
 ```json
 "ConnectionStrings": {
