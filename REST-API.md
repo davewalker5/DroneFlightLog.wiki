@@ -18,7 +18,7 @@ Step 1 is described in separate pages on this Wiki. Steps 2-5 are described belo
 
 To use the REST service, it's necessary to authenticate with it so there is a requirement for there to be at least one registered user in database.
 
-The [DroneFlightLog.Api](https://github.com/davewalker5/DroneFlightLog.Api) repository includes a user management tool that allows you to add users, change their passwords and remove users from the command line.
+The [DroneFlightLogDb](https://github.com/davewalker5/DroneFlightLogDb) repository includes a database management tool that allows you to add users, change their passwords and remove users from the command line.
 
 To use the tool, first edit the "appsettings.json" file in the "DroneFLightLog.Users" folder and set the location of the database to that used in step 1, above:
 
@@ -40,7 +40,12 @@ dotnet run
 The output from the "run" command should look similar to the following:
 
 ```
-Usage : DroneFlightLog.Users add|setpassword|delete username [password]
+Drone Flight Log Database Management 1.0.0.0
+Usage:
+[1] DroneFlightLog.Manager add username password
+[2] DroneFlightLog.Manager setpassword username password
+[3] DroneFlightLog.Manager delete username
+[4] DroneFlightLog.Manager update
 ```
 
 Add a user to the database by running the following command, replacing the <username> and <password> as appropriate:
@@ -52,7 +57,7 @@ dotnet run -- add <username> <password>
 The output should be similar to the following:
 
 ```
-Drone Flight Log User Management 1.0.0.0
+Drone Flight Log Database Management 1.0.0.0
 Added user <username>
 ```
 
