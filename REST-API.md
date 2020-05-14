@@ -20,7 +20,7 @@ To use the REST service, it's necessary to authenticate with it so there is a re
 
 The [DroneFlightLogDb](https://github.com/davewalker5/DroneFlightLogDb) repository includes a database management tool that allows you to add users, change their passwords and remove users from the command line.
 
-To use the tool, first edit the "appsettings.json" file in the "DroneFLightLog.Manager" folder and set the location of the database to that used in step 1, above:
+To use the tool, first edit the "appsettings.json" file in the "DroneFlightLog.Manager" folder and set the location of the database to that used in step 1, above:
 
 ```json
 {
