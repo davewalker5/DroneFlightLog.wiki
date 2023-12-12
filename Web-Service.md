@@ -33,5 +33,5 @@ Authorization: Bearer <token>
 
 ## Database Users
 
-- To authenticate, users must have a record in the FLIGHTLOGUSERS table of the database associating a username with their hashed password
+- To authenticate, users must have a record in the FlightLogUsers table of the database associating a username with their hashed password
 - Details on how to create a user are given in the "Database" section
