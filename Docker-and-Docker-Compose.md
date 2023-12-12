@@ -10,7 +10,6 @@ To run the Drone Flight Log UI and the associated Web Service in Docker:
 - Create a folder to contain the database and Docker Compose file
 - Create a database in that folder using the instructions in the "Database" section
 - Create a user in the database using the instructions in the "Database" section
-- Populate the flight properties using the instructions in the "Database" section
 
 When completed, the folder structure should look as follows:
 
@@ -93,3 +92,25 @@ C:\DroneFlightLog>docker compose --project-directory . down
  ✔ Container droneflightlogservice                Removed                                                                                                                      0.6s
  ✔ Network droneflightlog_droneflightlog-network  Removed                                                                                                                      0.2s
 ```
+
+## Flight Properties
+
+- The first time the application is run, the flight properties will be empty and it is recommended that an initial set of properties is configured via the UI
+- Once the application is running, setup the flight properties that can be associated with each flight
+- Browse to the "Data Maintenance > Flight Properties" option and use it to add the properties that can be recorded against each flight
+- The following is an example property set:
+
+| Property Name          | Type   | Single Instance |
+| ---------------------- | ------ | --------------- |
+| Wind Speed Minimum     | Number | Yes             |
+| Wind Speed Maximum     | Number | Yes             |
+| Wind Gust Speed        | Number | Yes             |
+| Temperature Minimum    | Number | Yes             |
+| Temperature Maximum    | Number | Yes             |
+| Battery Id             | String | Yes             |
+| Battery Charge Maximum | Number | Yes             |
+| Battery Charge Minimum | Number | Yes             |
+| Landings               | Number | Yes             |
+| Barometric Pressure    | Number | Yes             |
+
+- For further information on flight properties, see the section on the "Database"
