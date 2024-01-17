@@ -39,10 +39,12 @@ services:
     container_name: droneflightlogservice
     image: davewalker5/droneflightlogapisqlite:latest
     restart: always
+    ports:
+      - "8092:80"
     networks:
       - droneflightlog-network
     volumes:
-      - C:\DroneFlightLog:/var/opt/droneflightlog.api-1.2.0.0/
+      - C:\DroneFlightLog:/var/opt/droneflightlog.api-1.2.1.0/
 
 networks:
   droneflightlog-network:
