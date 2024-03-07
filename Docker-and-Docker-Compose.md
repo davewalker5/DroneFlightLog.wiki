@@ -52,7 +52,7 @@ networks:
 ```
 
 - Make sure the "drone-ui" port number, 8082 in this example, is an unused port on the local machine
-- The example assumes that the key and configuration files are in the local folder C:\DroneFlightLog
+- The example assumes that the database file is in the local folder C:\DroneFlightLog
 - This should be changed as appropriate
 - To start the application, open a terminal window, change to the folder and run the following command:
 
