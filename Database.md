@@ -150,7 +150,7 @@ If a new release of the application includes new database tables or changes to e
 
 The database management tool includes an option that applies migrations for you.
 
-To use the tool, first edit the "appsettings.json" file in the "DroneFlightLog.Manager" folder and set the location to point to the database to be updated:
+To use the tool, first make sure you've pulled the latest version of the repository. Edit the "appsettings.json" file in the "DroneFlightLog.Manager" folder and set the location to point to the database to be updated:
 
 ```json
 {
