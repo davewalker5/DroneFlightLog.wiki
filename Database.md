@@ -140,3 +140,33 @@ The output should look similar to the following:
 Drone Flight Log Database Management 1.1.0.0
 Added user someuser
 ```
+
+## Updating an Existing Database
+
+> **Warning**
+Before running a database update, first stop the Drone Flight Log (if it's running) and make a backup copy of the SQLite Database.
+
+The database management tool includes an option that completes the above actions for you.
+
+To use the tool, first edit the "appsettings.json" file in the "DroneFlightLog.Manager" folder and set the location to point to the database to be updated:
+
+```json
+{
+  "ConnectionStrings": {
+    "DroneLogDb": "Data Source=<path>/droneflightlog.db"
+  }
+}
+```
+
+Open a terminal window, change to your working copy of the DroneFlightLog.Manager project and enter the following commands to apply the latest migrations:
+
+```bash
+dotnet run -- update
+```
+
+The output should look similar to the following:
+
+```
+Drone Flight Log Database Management 1.1.0.0
+Added user someuser
+```
