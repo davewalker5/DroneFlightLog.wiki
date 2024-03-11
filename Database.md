@@ -143,10 +143,12 @@ Added user someuser
 
 ## Updating an Existing Database
 
-> **Warning**
-Before running a database update, first stop the Drone Flight Log (if it's running) and make a backup copy of the SQLite Database.
+> [!CAUTION]
+> **It's strongly recommended that you make a backup copy of the SQLite Database before applying database updates. To do this, stop the Drone Flight Log (if it's running) and make a copy of the SQLite Database file.**
 
-The database management tool includes an option that completes the above actions for you.
+If a new release of the application includes new database tables or changes to existing ones, it will include one or more _migrations_ to apply those changes to an existing database, without deleting the existing data.
+
+The database management tool includes an option that applies migrations for you.
 
 To use the tool, first edit the "appsettings.json" file in the "DroneFlightLog.Manager" folder and set the location to point to the database to be updated:
 
