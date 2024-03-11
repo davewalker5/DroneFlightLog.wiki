@@ -170,5 +170,5 @@ The output should look similar to the following:
 
 ```
 Drone Flight Log Database Management 1.1.0.0
-Added user someuser
+Applied the latest database migrations
 ```
