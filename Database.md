@@ -153,7 +153,8 @@ Added user someuser
 
 ## Updating an Existing Database
 
-> [!CAUTION] > **It's strongly recommended that you make a backup copy of the SQLite Database before applying database updates. To do this, stop the Drone Flight Log (if it's running) and make a copy of the SQLite Database file.**
+> [!CAUTION]
+> **It's strongly recommended that you make a backup copy of the SQLite Database before applying database updates. To do this, stop the Drone Flight Log (if it's running) and make a copy of the SQLite Database file.**
 
 If a new release of the application includes new database tables or changes to existing ones, it will include one or more _migrations_ to apply those changes to an existing database, without deleting the existing data.
 
