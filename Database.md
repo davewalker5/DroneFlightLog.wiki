@@ -4,14 +4,15 @@
 
 Conceptually, the schema is broken down into the following sections:
 
-| Section                 | Contents                                                              |
-| ----------------------- | --------------------------------------------------------------------- |
-| Drone Information       | The drones and associated models and manufacturers held in the log    |
-| Location Information    | The named locations for logged flights                                |
-| Operator Information    | Details of operators and their addresses                              |
-| Flight Properties       | The set of named properties that can be recorded about logged flights |
-| Flight Information      | The containing "Flight" and its associated property values            |
-| Security Implementation | Registered users for use in authentication via the web service        |
+| Section                 | Contents                                                                  |
+| ----------------------- | ------------------------------------------------------------------------- |
+| Drone Information       | The drones and associated models and manufacturers held in the log        |
+| Maintenance Information | Maintenance records and "maintainers" responsible for performing the work |
+| Location Information    | The named locations for logged flights                                    |
+| Operator Information    | Details of operators and their addresses                                  |
+| Flight Properties       | The set of named properties that can be recorded about logged flights     |
+| Flight Information      | The containing "Flight" and its associated property values                |
+| Security Implementation | Registered users for use in authentication via the web service            |
 
 ## Drone Information
 
@@ -22,6 +23,15 @@ Each drone is associated with with a named model that, in turn, is associated wi
 | Manufacturers | Named manufacturer details                        |
 | Models        | Named models, each associated with a manufacturer |
 | Drones        | Named drones, each associated with a model        |
+
+## Maintenance Information
+
+Each drone may have one or more maintenance records associated with it. Each record is, in turn, associated with a "maintainer" responsible for the work:
+
+| Table              | Description                                            |
+| ------------------ | ------------------------------------------------------ |
+| Maintainers        | Named maintainers                                      |
+| MaintenanceRecords | Maintenance records, each associated with a maintainer |
 
 ## Location Information
 
@@ -143,8 +153,7 @@ Added user someuser
 
 ## Updating an Existing Database
 
-> [!CAUTION]
-> **It's strongly recommended that you make a backup copy of the SQLite Database before applying database updates. To do this, stop the Drone Flight Log (if it's running) and make a copy of the SQLite Database file.**
+> [!CAUTION] > **It's strongly recommended that you make a backup copy of the SQLite Database before applying database updates. To do this, stop the Drone Flight Log (if it's running) and make a copy of the SQLite Database file.**
 
 If a new release of the application includes new database tables or changes to existing ones, it will include one or more _migrations_ to apply those changes to an existing database, without deleting the existing data.
 
