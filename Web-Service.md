@@ -5,6 +5,7 @@
   - Adding, updating and retrieving details for:
     - Operators
     - Drones
+    - Maintainers and drone maintenance records
     - Manufacturers and the drone models they produce
     - Locations
     - Log entries
