@@ -3,7 +3,7 @@
 > [!NOTE]
 > The instructions, below, assume you are running the application using the Docker container images
 
-### Update the Local Docker Container Images
+### Remove the Local Docker Container Images
 
 - Stop the application, if it's running
 - Run the following command to list local docker container images:
