@@ -35,26 +35,53 @@ docker rmi cfad228eaf4a --force
 
 ### Update the Docker Compose File
 
+#### Upgrading to Versions Prior to 1.4.0.0
+
 - The release notes will indicate the version of the API associated with the release
-- Using the section on "Docker and Docker Compose" as a reference, find the following lines in your Docker Compose file:
+- Using the section on "Docker and Docker Compose" as a reference, find the volume mount for the database folder in the Docker Compose file
+- They will look similar to the following:
 
 ```yaml
 volumes:
-    - C:\DroneFlightLog:/var/opt/droneflightlog.api-x.x.x.x/
+  - C:\DroneFlightLog:/var/opt/droneflightlog.api-x.x.x.x/
 ```
 
+- Where "C:\DroneFlightLog" is the local path to the database folder
 - Update the "x.x.x.x" to match the version number of the API and save your changes
 - For example, for version 1.3.0.0 of the API the result would be:
 
 ```yaml
 volumes:
-    - C:\DroneFlightLog:/var/opt/droneflightlog.api-1.3.0.0/
+  - C:\DroneFlightLog:/var/opt/droneflightlog.api-1.3.0.0/
 ```
+
+#### Upgrading to Version 1.4.0.0
+
+- Beginning with version 1.4.0.0, the API version is no longer included in the path to the database folder in the running API container
+- Using the section on "Docker and Docker Compose" as a reference, find the volume mount for the database folder in the Docker Compose file
+- They will look similar to the following:
+
+```yaml
+volumes:
+  - C:\DroneFlightLog:/var/opt/droneflightlog.api-x.x.x.x/
+```
+
+- Where "C:\DroneFlightLog" is the local path to the database folder
+- Remove the "-x.x.x.x" and save your changes:
+
+```yaml
+volumes:
+  - C:\DroneFlightLog:/var/opt/droneflightlog.api/
+```
+
+#### Upgrading to Versions Greater than 1.4.0.0
+
+- If you have not previously upgraded to 1.4.0.0, follow the instructions for that version, above
+- If you've already made the changes required for 1.4.0.0, no further changes are needed
 
 ### Applying Database Updates
 
-> [!CAUTION]
-> **If the release requires database updates to be applied, it's strongly recommended that you make a backup copy of the SQLite Database before applying them**
+> [!CAUTION] > **If the release requires database updates to be applied, it's strongly recommended that you make a backup copy of the SQLite Database before applying them**
 
 - The release notes will indicate if the new release requires any database migrations to be applied
 - If so, follow the instructions in the "Database > Updating an Existing Database" section of the Wiki
