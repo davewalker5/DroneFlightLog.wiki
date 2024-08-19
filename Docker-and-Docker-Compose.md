@@ -44,7 +44,7 @@ services:
     networks:
       - droneflightlog-network
     volumes:
-      - C:\DroneFlightLog:/var/opt/droneflightlog.api-1.3.0.0/
+      - C:\DroneFlightLog:/var/opt/droneflightlog.api/
 
 networks:
   droneflightlog-network:
