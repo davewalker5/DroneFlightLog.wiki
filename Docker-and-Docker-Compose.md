@@ -27,6 +27,7 @@ services:
   drone-ui:
     container_name: droneflightlogmvc
     image: davewalker5/droneflightlogmvc:latest
+    platform: linux/amd64
     restart: always
     ports:
       - "8082:80"
@@ -38,6 +39,7 @@ services:
   drone-api:
     container_name: droneflightlogservice
     image: davewalker5/droneflightlogapisqlite:latest
+    platform: linux/amd64
     restart: always
     ports:
       - "8092:80"
